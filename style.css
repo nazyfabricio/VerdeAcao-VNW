@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #66bb6a;
+  height: 20vh;
+  color: #ffffff;
+  padding-top: 50px;
+  padding-left: 50px;
+  padding-right: 30px;
+  padding-bottom: 70px;
+}
+header h2 {
+  display: inline-block;
+  width: 40%;
+  padding-left: 150px;
+  margin-top: 10px;
+}
+header nav {
+  width: 40%;
+  display: inline-block;
+  text-align: end;
+}
+header nav a {
+  margin-left: 50px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.background {
+  background-image: url("assets/background.png");
+  height: 70vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 150px;
+}
+
+h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+  font-family: "Sansita Swashed", system-ui;
+}
+
+p {
+  font-size: 1.5rem;
+  width: 65%;
+  margin-bottom: 30px;
+  margin-left: 280px;
+}
+
+button {
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+}/*# sourceMappingURL=style.css.map */

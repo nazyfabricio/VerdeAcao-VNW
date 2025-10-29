@@ -1,0 +1,76 @@
+* {
+  margin: 0; // Retira toda a margem padrão do site. Espaçamento externo das caixas.
+  padding: 0; // Retira os espaçamentos internos das caixas. O preenchimento das caixas.
+  box-sizing: border-box; // Faz o navegador obedecer todas as medidas que eu coloco nas minhas caixas.Inclui padding e borda no cálculo do tamanho.
+}
+
+header {
+  background-color: #66bb6a;
+  height: 20vh;
+  color: #ffffff;
+  padding-top: 50px; // Espaçamento de cima para baixo
+  padding-left: 50px; // Espaçamento da esquerda para a direita
+  padding-right: 30px;
+  padding-bottom: 70px;
+
+  // margin: 30px;
+  // margin-top: 20px; // Empurra a caixa de cima para baixo
+  //  margin-left: 30px; // Empurra da esquerda para a esquerda
+  // margin-right: 50px; // Empurra da direita para a esquerda
+  // margin-bottom: 20px; // Empurra de baixo para cima
+
+  h2 {
+    // background-color: red;
+    display: inline-block; // Ocupa apenas o tamanho do conteúdo
+    width: 40%;
+    // height: 10vh;
+    padding-left: 150px;
+    margin-top: 10px;
+    // margin-bottom: 20px;
+  }
+
+  nav {
+    // background-color: aqua;
+    width: 40%;
+    display: inline-block;
+    text-align: end;
+
+    a {
+      //  background-color: yellow;
+      margin-left: 50px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+  }
+}
+
+//display inline-block dá para manipular os valores da caixa, quando só o inline não é possivel fazer essa alteração
+
+.background {
+  background-image: url("assets/background.png");
+  height: 70vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 150px;
+}
+h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+  font-family: "Sansita Swashed", system-ui;
+}
+p {
+  font-size: 1.5rem;
+  width: 65%;
+  margin-bottom: 30px;
+  margin-left: 280px;
+}
+
+button {
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px; // Arredonda o botão, não deixa ele quadradão
+}
